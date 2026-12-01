@@ -334,7 +334,7 @@ class SMC_Location_Scanner {
 			$this->add( $findings, 'Year', $this->snip( $s, $m[0][1], strlen( $m[0][0] ) ), $widget, '', 'year' );
 		}
 
-		$social = '#https?://(?:www\.|m\.)?(?:facebook\.com|fb\.com|instagram\.com|tiktok\.com|youtube\.com/(?:@|c/|channel/|user/)|g\.page|business\.google\.com|google\.com/maps/place|maps\.app\.goo\.gl|search\.google\.com/local)[^\s"\'<>]*#i';
+		$social = '#https?://(?:www\.|m\.)?(?:facebook\.com|fb\.com|instagram\.com|tiktok\.com|yelp\.com/biz/|youtube\.com/(?:@|c/|channel/|user/)|g\.page|business\.google\.com|google\.com/maps/place|maps\.app\.goo\.gl|search\.google\.com/local)[^\s"\'<>]*#i';
 		if ( preg_match_all( $social, $s, $all, PREG_OFFSET_CAPTURE ) ) {
 			foreach ( $all[0] as $hit ) {
 				$this->add( $findings, 'Social link', $hit[0], $widget, '', $hit[0] );

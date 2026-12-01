@@ -227,7 +227,7 @@ class SMC_Location_Fixer {
 
 	private function social_sc( $url ) {
 		$host = strtolower( (string) wp_parse_url( $url, PHP_URL_HOST ) );
-		foreach ( [ 'facebook' => 'facebook_url', 'fb.com' => 'facebook_url', 'instagram' => 'instagram_url', 'tiktok' => 'tiktok_url', 'youtube' => 'youtube_url', 'google' => 'google_business_url', 'g.page' => 'google_business_url', 'goo.gl' => 'google_business_url' ] as $needle => $field ) {
+		foreach ( [ 'facebook' => 'facebook_url', 'fb.com' => 'facebook_url', 'instagram' => 'instagram_url', 'tiktok' => 'tiktok_url', 'yelp' => 'yelp_url', 'youtube' => 'youtube_url', 'google' => 'google_business_url', 'g.page' => 'google_business_url', 'goo.gl' => 'google_business_url' ] as $needle => $field ) {
 			if ( false !== strpos( $host, $needle ) ) {
 				return $this->sc( $field );
 			}

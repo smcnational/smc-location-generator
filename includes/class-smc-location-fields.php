@@ -37,6 +37,7 @@ class SMC_Location_Fields {
 		'instagram_url'       => 'Instagram',
 		'youtube_url'         => 'YouTube',
 		'tiktok_url'          => 'TikTok',
+		'yelp_url'            => 'Yelp',
 		'google_business_url' => 'Google',
 	];
 

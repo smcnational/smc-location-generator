@@ -124,7 +124,7 @@ class SMC_Location_Guide {
 						[ '[location field="email"]', 'The email address' ],
 						[ '[location field="email_link"]', 'mailto: link, for a button\'s Link' ],
 						[ '[location field="booking_link"]', 'The booking form link, for a button\'s Link' ],
-						[ '[location field="google_business_url"]', 'Google Business Profile link (also facebook_url, instagram_url, youtube_url, tiktok_url)' ],
+						[ '[location field="google_business_url"]', 'Google Business Profile link (also facebook_url, instagram_url, youtube_url, tiktok_url, yelp_url)' ],
 						[ '[location_url]', 'The location\'s main page URL' ],
 						[ '[current_slug]', 'The current page\'s slug' ],
 					]

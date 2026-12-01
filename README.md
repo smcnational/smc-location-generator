@@ -15,7 +15,7 @@ Requires Elementor Pro and the SMC `[location]` system (the `location_category` 
 
 The plugin adds a **Hours, Social & Map** box to every location's edit screen, below the existing phone and address fields:
 - **Hours:** Monday through Sunday, plus an optional note.
-- **Social:** Facebook, Instagram, YouTube, TikTok, Google Business Profile.
+- **Social:** Facebook, Instagram, YouTube, TikTok, Yelp, Google Business Profile.
 - **Map:** paste the Google Maps embed code (**Share > Embed a map > Copy HTML**).
 
 The fields are defined in the plugin, so every site gets the same ones. Fill them in for each existing location once.
@@ -34,7 +34,7 @@ Show them anywhere with shortcodes. They work in Elementor's Shortcode widget, i
 | `[location_reviews]` | The location's reviews (see Reviews below) |
 | `[location_map]` | Google Map, at the height set in **Locations > Settings** |
 | `[location_map height="300"]` | One map at a different height (optional; overrides the setting for that map only) |
-| `[location field="hours_monday"]` | One value. Works with every field name: `hours_monday` to `hours_sunday`, `hours_note`, `facebook_url`, `instagram_url`, `youtube_url`, `tiktok_url`, `google_business_url` |
+| `[location field="hours_monday"]` | One value. Works with every field name: `hours_monday` to `hours_sunday`, `hours_note`, `facebook_url`, `instagram_url`, `youtube_url`, `tiktok_url`, `yelp_url`, `google_business_url` |
 
 Add `location="springfield"` to any of them to show a specific location, for example on the corporate homepage or the Our Locations page.
 
@@ -486,7 +486,7 @@ You only enter the new office's details. The current values (Springfield's phone
 | `email` | copied | The new office's email. Left out, the copied location's email is kept (with a warning) |
 | `email_label` | copied | Email button text. Blank keeps the copied text; `"none"` falls back to the site default |
 | `form` | copied | The JotForm for `[location_form]`: link, ID or embed code. Left out, the copied location's form is kept (with a warning), or the booking form is used if it has none |
-| `social` | copied | `facebook`, `instagram`, `youtube`, `tiktok`, `google`. Blank keeps the copied link; `"none"` removes it |
+| `social` | copied | `facebook`, `instagram`, `youtube`, `tiktok`, `yelp`, `google`. Blank keeps the copied link; `"none"` removes it |
 | `map` | empty | Google Maps embed code or embed URL. Never copied from the source location |
 | `replace` | `{}` | Extra `"old": "new"` swaps for location-specific text typed into pages: `"Downtown Oldtown": "Downtown Springfield"` |
 | `slug` | city, slugified | URL slug for the new location |
